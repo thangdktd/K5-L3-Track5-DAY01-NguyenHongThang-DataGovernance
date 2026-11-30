@@ -10,7 +10,7 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | Thành viên cá nhân | Không công khai | Trưởng nhóm; Steward dữ liệu; Phụ trách quyền riêng tư; Phụ trách rủi ro AI; Người trình bày |Toàn bộ CP0–CP5 theo kế hoạch; tự kiểm tra bằng chứng và tiêu chí Rubric|
+| 1 | Nguyễn Hồng Thắng | 2A202603829 | Trưởng nhóm; Steward dữ liệu; Phụ trách quyền riêng tư; Phụ trách rủi ro AI; Người trình bày |Toàn bộ CP0–CP5 theo kế hoạch; tự kiểm tra bằng chứng và tiêu chí Rubric|
 
 
 ## INDIVIDUAL
